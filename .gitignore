@@ -1,0 +1,4 @@
+# Backend secrets
+backend/.env
+backend/*firebase*.json
+backend/*-adminsdk-*.json
