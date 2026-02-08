@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "527133382185",
+    "project_id": "mobilproje-df99d",
+    "storage_bucket": "mobilproje-df99d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527133382185:android:61581cd75f5bd041796e38",
+        "android_client_info": {
+          "package_name": "com.example.btk_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "527133382185-ap4p7i9i93545r9mk255prggtou8uakj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.btk_project",
+            "certificate_hash": "619116a4a9bfc51f86a06d11e9b51cf2957777a3"
+          }
+        },
+        {
+          "client_id": "527133382185-79o45lrv4ii2uta7d7m330q0gae97glg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxZjAmn1MdXXmH_fED043sHJKFqjztuAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "527133382185-79o45lrv4ii2uta7d7m330q0gae97glg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "527133382185-87fncanrmne1f2cdmcvt5s3ej2mu4082.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.btkProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

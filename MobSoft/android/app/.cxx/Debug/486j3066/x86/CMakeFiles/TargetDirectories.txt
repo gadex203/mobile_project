@@ -1,0 +1,2 @@
+D:/Belgeler/workspace/mobil_final/mobil_final/MobSoft/android/app/.cxx/Debug/486j3066/x86/CMakeFiles/edit_cache.dir
+D:/Belgeler/workspace/mobil_final/mobil_final/MobSoft/android/app/.cxx/Debug/486j3066/x86/CMakeFiles/rebuild_cache.dir

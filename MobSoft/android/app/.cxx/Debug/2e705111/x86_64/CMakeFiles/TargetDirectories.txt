@@ -1,0 +1,2 @@
+D:/deneme/mobil_final/MobSoft/android/app/.cxx/Debug/2e705111/x86_64/CMakeFiles/edit_cache.dir
+D:/deneme/mobil_final/MobSoft/android/app/.cxx/Debug/2e705111/x86_64/CMakeFiles/rebuild_cache.dir
